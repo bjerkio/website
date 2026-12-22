@@ -192,9 +192,9 @@ const event = defineCollection({
         .default({
           name: "Bjerk",
           address: {
-            streetAddress: "Akersgata 51",
+            streetAddress: "Gaustadalléen 21",
             addressLocality: "Oslo",
-            postalCode: "0180",
+            postalCode: "0349",
             addressCountry: "NO",
           },
         }),
