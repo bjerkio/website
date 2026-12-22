@@ -6,7 +6,7 @@ import formatHumanDate from "../../utils";
 
 export async function getStaticPaths() {
   const blogEntries = await getCollection("post");
-  return blogEntries.map((entry) => ({
+  return blogEntries.map(entry => ({
     params: { slug: entry.slug },
     props: { entry },
   }));
@@ -21,7 +21,7 @@ const authors = Array.isArray(rawAuthors) ? rawAuthors : [rawAuthors];
 const [mainAuthor] = authors;
 const authorNames = authors
   .map(
-    (author) =>
+    author =>
       `${author.data.givenName} ${author.data.familyName} (${author.data.position})`,
   )
   .join(", ");
@@ -44,7 +44,7 @@ const makeUrl = (path: string) => new URL(path, Astro.site).toString();
     // about: entry.data.description,
     description: entry.data.description,
     // TODO: wordCount: 1394,
-    author: authors.map((author) => ({
+    author: authors.map(author => ({
       "@type": "Person",
       name: `${author.data.givenName} ${author.data.familyName}`,
       url: Astro.site,
@@ -70,10 +70,10 @@ const makeUrl = (path: string) => new URL(path, Astro.site).toString();
       priceRange: "$$$",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "Akersgata 51",
+        streetAddress: "Gaustadalléen 21",
         addressLocality: "Oslo",
         addressRegion: "Oslo",
-        postalCode: "0180",
+        postalCode: "0349",
         addressCountry: "NO",
       },
       sameAs: [
@@ -120,7 +120,7 @@ const makeUrl = (path: string) => new URL(path, Astro.site).toString();
             noen andre enn Bjerk.
           </div>
         )
-        }
+      }
     </article>
   </main>
 </Layout>

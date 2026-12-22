@@ -25,7 +25,7 @@ Cardboard and generate an invoice email.
 ## Bjerk AS (Norway)
 
 - **VAT ID (Org. nr.):** 998 732 867
-- **Office Address:** Akersgata 51, 0180 Oslo
+- **Office Address:** Gaustadalléen 21, 0349 Oslo
 - **Postal Address:** Prost Hallings vei 46A, 0666 Oslo
 - **Bank account:** 1503.29.29602
 - **IBAN:** NO47 1503 2929 602

@@ -41,7 +41,7 @@ export const GET: APIRoute = async () => {
     "",
     "- E-post: kontoret@bjerk.io",
     "- Telefon: +47 22 12 05 12",
-    "- Adresse: Arbins gate 11, 0253 Oslo, Norge",
+    "- Adresse: Gaustadalléen 21, 0349 Oslo, Norge",
     "",
   ].join("\n");
 
